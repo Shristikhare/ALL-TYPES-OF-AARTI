@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All-in-One Aarti App</title>
+    <link rel="stylesheet" href="C:\Users\Lenovo\Desktop\shristinew\AARTI.CSS">
+</head>
+
+<body>
+    <div class="header">
+        <h1>✨ All-in-One Aarti Sangrah ✨</h1>
+        <input type="text" id="search" placeholder="Search God, Festival, Aarti...">
+    </div>
+
+    <div class="container" id="aartiContainer">
+
+        <!-- Ganesh Ji -->
+        <div class="card" onclick="openAarti('ganesh')">
+            <img src="https://i.imgur.com/nRZ3n1U.png" alt="">
+            <h3>Ganesh Ji Aarti</h3>
+        </div>
+
+        <!-- Shiv Ji -->
+        <div class="card" onclick="openAarti('shiv')">
+            <img src="https://i.imgur.com/d5eUa4k.png" alt="">
+            <h3>Shiv Ji Aarti</h3>
+        </div>
+
+        <!-- Durga Mata -->
+        <div class="card" onclick="openAarti('durga')">
+            <img src="https://i.imgur.com/aaXWojW.png" alt="">
+            <h3>Durga Mata Aarti</h3>
+        </div>
+
+        <!-- Festival -->
+        <div class="card" onclick="openAarti('diwali')">
+            <img src="https://i.imgur.com/PFZog8X.png" alt="">
+            <h3>Diwali Aarti</h3>
+        </div>
+
+    </div>
+
+    <!-- AARTI POPUP -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">×</span>
+            <h2 id="aartiTitle"></h2>
+            <pre id="aartiText"></pre>
+        </div>
+    </div>
+
+    <script src="C:\Users\Lenovo\Desktop\shristinew\AARTI.JS"></script>
+</body>
+</html>
